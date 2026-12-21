@@ -1,5 +1,0 @@
-python-pptx
-lxml
-Pillow
-PyMuPDF
-openpyxl
