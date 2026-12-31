@@ -1,0 +1,4 @@
+interface:
+  display_name: "学术 PPT · 丰富版"
+  short_description: "从研究材料制作可编辑的学术演示稿，按证据构图并逐页复核"
+  default_prompt: "请使用 $academic-ppt-formal，根据我的材料制作一份学术汇报 PPT。"
