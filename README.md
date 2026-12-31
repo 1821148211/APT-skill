@@ -1,4 +1,4 @@
-# Academic-PPT-skill V1.4.0
+# Academic-PPT-skill V1.5.0
 
 一款面向科研场景的 Codex Skill，适用于文献汇报、课题组会、开题答辩、学术会议等场景。
 
